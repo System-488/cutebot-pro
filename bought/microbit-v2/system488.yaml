@@ -1,0 +1,18 @@
+system488: 1
+kind: bought
+title: BBC micro:bit V2
+summary: A stand-in for the BBC micro:bit V2, for designing mounts, slots and cages around it.
+status: draft
+maker: Micro:bit Educational Foundation
+where: https://microbit.org/buy/
+measured: false
+facts:
+  - { label: Board, value: "51.6 × 42 × 1.6 mm, corners rounded 3 mm" }
+  - { label: Depth, value: "11.65 mm: 4.55 mm in front for the buttons, 5.5 mm behind for the battery socket" }
+  - { label: Large holes, value: "Five, 4 mm across, 6.86 mm up from the bottom edge" }
+source: src/microbit_v2.scad
+pieces:
+  - { id: board, label: Board, stl: stl/board.stl, colour: "#202024", model: { scad: src/microbit_v2.scad, set: { part: board } } }
+  - { id: gold, label: Contacts, stl: stl/gold.stl, colour: "#c9a227", model: { scad: src/microbit_v2.scad, set: { part: gold } } }
+  - { id: parts, label: Buttons and components, stl: stl/parts.stl, colour: "#5a5d63", model: { scad: src/microbit_v2.scad, set: { part: parts } } }
+  - { id: leds, label: LEDs, stl: stl/leds.stl, colour: "#e9e4d4", model: { scad: src/microbit_v2.scad, set: { part: leds } } }

@@ -1,0 +1,8 @@
+system488: 1
+package:
+  title: Cutebot Pro robot
+  summary: A ready-made micro:bit robot in a printed cage of pin holes, with the cages and the page about the kit.
+  licence: CC0-1.0
+  authors:
+    - name: The LEAGUE of Amazing Programmers
+      url: https://jointheleague.org

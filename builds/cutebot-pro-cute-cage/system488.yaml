@@ -1,0 +1,57 @@
+system488: 1
+kind: build
+title: Cutebot Pro with the Cute Cage
+summary: A ready-made micro:bit robot inside one printed cage. The cage gives it pin holes on every side, so anything else can be attached.
+status: draft
+kits: [cutebot-pro]
+buy:
+- {item: ELECFREAKS Cutebot Pro, price: '$49.90 on sale, about $72 from resellers'}
+- {item: 'micro:bit'}
+- {item: 'M3 screws: 2 of 6 mm and 4 of 10 mm'}
+print:
+- {item: 'Cute Cage, as a single print', ref: parts/cute-cage}
+techniques:
+- github:System-488/frames-and-brackets/techniques/tapered-holes
+view: [-1.0, 1.35, 0.8]
+pieces:
+- {id: battery, label: Battery, hardware: true, stl: assembly/battery.stl, colour: '#1b1b1d'}
+- {id: bushings, label: Bushings, hardware: true, stl: assembly/bushings.stl, colour: '#c9a227'}
+- {id: buzzer, label: Buzzer, hardware: true, stl: assembly/buzzer.stl, colour: '#202022'}
+- {id: cage, label: Cage, stl: assembly/cage.stl, colour: '#8e6bd6'}
+- {id: cage_screws, label: Cage screws, hardware: true, stl: assembly/cage_screws.stl, colour: '#c0c4cc'}
+- {id: caps, label: Caps, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/caps.stl, colour: '#c4c8ce'}
+- {id: chips, label: Chips, hardware: true, stl: assembly/chips.stl, colour: '#262628'}
+- {id: dark_rear, label: Dark rear, hardware: true, stl: assembly/dark_rear.stl, colour: '#151515'}
+- {id: edge_connector, label: Edge connector, hardware: true, stl: assembly/edge_connector.stl, colour: '#5fb0e6'}
+- {id: edge_pins, label: Edge pins, hardware: true, stl: assembly/edge_pins.stl, colour: '#c9a227'}
+- {id: encoders, label: Encoders, hardware: true, stl: assembly/encoders.stl, colour: '#3a6b35'}
+- {id: headers_g, label: Headers g, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/headers_g.stl, colour: '#151515'}
+- {id: headers_signal_l, label: Headers signal l, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/headers_signal_l.stl, colour: '#2456c8'}
+- {id: headers_signal_r, label: Headers signal r, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/headers_signal_r.stl, colour: '#e8d22c'}
+- {id: headers_v, label: Headers v, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/headers_v.stl, colour: '#d02a2a'}
+- {id: headlight_leads, label: Headlight leads, hardware: true, stl: assembly/headlight_leads.stl, colour: '#b8bcc2'}
+- {id: headlights, label: Headlights, hardware: true, stl: assembly/headlights.stl, colour: '#f0eeea'}
+- {id: housings, label: Housings, hardware: true, stl: assembly/housings.stl, colour: '#3a7fc4'}
+- {id: hubs, label: Hubs, hardware: true, stl: assembly/hubs.stl, colour: '#8a8d91'}
+- {id: inserts, label: Inserts, hardware: true, stl: assembly/inserts.stl, colour: '#c8ccd2'}
+- {id: jsts, label: Jsts, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/jsts.stl, colour: '#f2efe6'}
+- {id: lower_blue, label: Lower blue, hardware: true, stl: assembly/lower_blue.stl, colour: '#1c5288'}
+- {id: lower_cream, label: Lower cream, hardware: true, stl: assembly/lower_cream.stl, colour: '#f3edc8'}
+- {id: lower_deck, label: Lower deck, hardware: true, stl: assembly/lower_deck.stl, colour: '#f4f5f2'}
+- {id: lqfp, label: Lqfp, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/lqfp.stl, colour: '#262628'}
+- {id: microbit, label: 'micro:bit', bought: bought/microbit-v2, stl: assembly/microbit.stl, colour: '#202024', model: {scad: src/microbit_in_place.scad, set: {part: board}}}
+- {id: microbit_gold, label: 'micro:bit contacts', bought: bought/microbit-v2, stl: assembly/microbit_gold.stl, colour: '#c9a227', model: {scad: src/microbit_in_place.scad, set: {part: gold}}}
+- {id: microbit_parts, label: 'micro:bit buttons and components', bought: bought/microbit-v2, stl: assembly/microbit_parts.stl, colour: '#5a5d63', model: {scad: src/microbit_in_place.scad, set: {part: parts}}}
+- {id: microbit_leds, label: 'micro:bit LEDs', bought: bought/microbit-v2, stl: assembly/microbit_leds.stl, colour: '#e9e4d4', model: {scad: src/microbit_in_place.scad, set: {part: leds}}}
+- {id: motors, label: Motors, hardware: true, stl: assembly/motors.stl, colour: '#b8bcc2'}
+- {id: press_nuts, label: Press nuts, hardware: true, stl: assembly/press_nuts.stl, colour: '#c8ccd2'}
+- {id: rear_parts, label: Rear parts, hardware: true, stl: assembly/rear_parts.stl, colour: '#f2efe6'}
+- {id: rivets, label: Rivets, hardware: true, stl: assembly/rivets.stl, colour: '#f4f4f2'}
+- {id: screws, label: Screws, hardware: true, stl: assembly/screws.stl, colour: '#c8ccd2'}
+- {id: sonar_socket, label: Sonar socket, hardware: true, licence: CC-BY-SA-4.0, stl: assembly/sonar_socket.stl, colour: '#151515'}
+- {id: standoffs, label: Standoffs, hardware: true, stl: assembly/standoffs.stl, colour: '#c9a227'}
+- {id: tyres, label: Tyres, hardware: true, stl: assembly/tyres.stl, colour: '#151515'}
+- {id: under_parts, label: Under parts, hardware: true, stl: assembly/under_parts.stl, colour: '#f2efe6'}
+- {id: upper_deck, label: Upper deck, hardware: true, stl: assembly/upper_deck.stl, colour: '#f4f5f2'}
+- {id: upper_print, label: Upper print, hardware: true, stl: assembly/upper_print.stl, colour: '#1c5288'}
+- {id: upper_screws, label: Upper screws, hardware: true, stl: assembly/upper_screws.stl, colour: '#c8ccd2'}

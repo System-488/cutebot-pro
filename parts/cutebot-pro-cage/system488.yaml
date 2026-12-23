@@ -1,0 +1,58 @@
+system488: 1
+kind: part
+title: Cutebot Pro cage
+summary: A cage around the ELECFREAKS Cutebot Pro. It gives the robot flat pin-hole surfaces on the top, the sides, the front and the back, and a front mount for a ball caster or a gripper.
+status: draft
+kits: [cutebot-pro]
+group: robots
+facts:
+- {label: Fits, value: 'ELECFREAKS Cutebot Pro, measured from a 3D scan'}
+- {label: Prints, value: '18: 11 designs, 7 of them in left and right pairs'}
+- {label: Mounts with, value: 8 M3 screws into the robot's own bosses}
+- {label: Joins with, value: Friction pins on one 8 mm grid}
+hardware:
+- {item: 8 M3 × 6 socket-head screws}
+- {item: '85 friction pins, 2 units long'}
+- {item: 'An EV3 ball caster, in place of the robot''s own casters'}
+source: src/cutebot_cage.scad
+view: [-1.0, 1.35, 0.95]
+pieces:
+- {id: nose, label: Nose, note: 'On the lower deck, screwed to the two front bosses', stl: assembly/nose.stl, colour: '#e67e22', model: {scad: src/cutebot_cage.scad, set: {part: nose}}}
+- {id: lobe_l, label: 'Lobe, left', note: 'On the front lobe, screwed to its boss', stl: assembly/lobe_l.stl, colour: '#3cb371', model: {scad: src/cutebot_cage.scad, set: {part: lobe_l}}}
+- {id: lobe_r, label: 'Lobe, right', stl: assembly/lobe_r.stl, colour: '#3cb371', model: {scad: src/cutebot_cage.scad, set: {part: lobe_r}}}
+- {id: rail_l, label: 'Rail, left', note: 'On the upper deck, screwed to two bosses', stl: assembly/rail_l.stl, colour: '#4169e1', model: {scad: src/cutebot_cage.scad, set: {part: rail_l}}}
+- {id: rail_r, label: 'Rail, right', stl: assembly/rail_r.stl, colour: '#4169e1', model: {scad: src/cutebot_cage.scad, set: {part: rail_r}}}
+- {id: wall_l, label: 'Wall, left', note: Stands on the rail and holds up the wheel deck, stl: assembly/wall_l.stl, colour: '#5dade2', model: {scad: src/cutebot_cage.scad, set: {part: wall_l}}}
+- {id: wall_r, label: 'Wall, right', stl: assembly/wall_r.stl, colour: '#5dade2', model: {scad: src/cutebot_cage.scad, set: {part: wall_r}}}
+- {id: front_l, label: 'Front bulkhead, left', note: In front of the wheel, stl: assembly/front_l.stl, colour: '#c0392b', model: {scad: src/cutebot_cage.scad, set: {part: front_l}}}
+- {id: front_r, label: 'Front bulkhead, right', stl: assembly/front_r.stl, colour: '#c0392b', model: {scad: src/cutebot_cage.scad, set: {part: front_r}}}
+- {id: skirt_l, label: 'Skirt, left', note: Outside the wheel, stl: assembly/skirt_l.stl, colour: '#d35400', model: {scad: src/cutebot_cage.scad, set: {part: skirt_l}}}
+- {id: skirt_r, label: 'Skirt, right', stl: assembly/skirt_r.stl, colour: '#d35400', model: {scad: src/cutebot_cage.scad, set: {part: skirt_r}}}
+- {id: deck_l, label: 'Wheel deck, left', note: The big flat top over the wheel, stl: assembly/deck_l.stl, colour: '#8e44ad', model: {scad: src/cutebot_cage.scad, set: {part: deck_l}}}
+- {id: deck_r, label: 'Wheel deck, right', stl: assembly/deck_r.stl, colour: '#8e44ad', model: {scad: src/cutebot_cage.scad, set: {part: deck_r}}}
+- {id: rear, label: Rear bulkhead, note: The full width behind the robot, stl: assembly/rear.stl, colour: '#c0392b', model: {scad: src/cutebot_cage.scad, set: {part: rear}}}
+- {id: fwall, label: Front wall, note: The full width; the caster or a gripper pins into its bottom row, stl: assembly/fwall.stl, colour: '#a93226', model: {scad: src/cutebot_cage.scad, set: {part: fwall}}}
+- {id: fside_l, label: 'Front side, left', stl: assembly/fside_l.stl, colour: '#d35400', model: {scad: src/cutebot_cage.scad, set: {part: fside_l}}}
+- {id: fside_r, label: 'Front side, right', stl: assembly/fside_r.stl, colour: '#d35400', model: {scad: src/cutebot_cage.scad, set: {part: fside_r}}}
+- {id: fdeck, label: Front deck, note: 'With an opening over the micro:bit, so it still lifts out', stl: assembly/fdeck.stl, colour: '#7d3c98', model: {scad: src/cutebot_cage.scad, set: {part: fdeck}}}
+- {id: pins, label: Friction pins, note: '85, 2 units long', hardware: true, stl: assembly/pins.stl, colour: '#222222', model: {scad: src/cutebot_cage.scad, set: {part: pins}}}
+- {id: screws, label: M3 screws, note: '8, 6 mm long', hardware: true, stl: assembly/screws.stl, colour: '#99aaaa', model: {scad: src/cutebot_cage.scad, set: {part: screws}}}
+prints:
+- {title: Nose, set: Lower deck, stl: [stl/nose.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_nose}}}
+- {title: 'Lobe, left', set: Lower deck, stl: [stl/lobe_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_lobe_l}}}
+- {title: 'Lobe, right', set: Lower deck, stl: [stl/lobe_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_lobe_r}}}
+- {title: 'Rail, left', set: Upper deck, stl: [stl/rail_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_rail_l}}}
+- {title: 'Rail, right', set: Upper deck, stl: [stl/rail_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_rail_r}}}
+- {title: 'Wall, left', set: Upper deck, stl: [stl/wall_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_wall_l}}}
+- {title: 'Wall, right', set: Upper deck, stl: [stl/wall_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_wall_r}}}
+- {title: 'Front bulkhead, left', set: Around the wheels, stl: [stl/front_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_front_l}}}
+- {title: 'Front bulkhead, right', set: Around the wheels, stl: [stl/front_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_front_r}}}
+- {title: 'Skirt, left', set: Around the wheels, stl: [stl/skirt_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_skirt_l}}}
+- {title: 'Skirt, right', set: Around the wheels, stl: [stl/skirt_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_skirt_r}}}
+- {title: 'Wheel deck, left', set: Around the wheels, stl: [stl/deck_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_deck_l}}}
+- {title: 'Wheel deck, right', set: Around the wheels, stl: [stl/deck_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_deck_r}}}
+- {title: Rear bulkhead, set: Around the wheels, stl: [stl/rear.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_rear}}}
+- {title: Front wall, set: Front, stl: [stl/fwall.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_fwall}}}
+- {title: 'Front side, left', set: Front, stl: [stl/fside_l.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_fside_l}}}
+- {title: 'Front side, right', set: Front, stl: [stl/fside_r.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_fside_r}}}
+- {title: Front deck, set: Front, stl: [stl/fdeck.stl], note: Print 1, model: {scad: src/cutebot_cage.scad, set: {part: print_fdeck}}}

@@ -1,0 +1,11 @@
+system488: 1
+kind: kit
+title: Cutebot Pro
+summary: ELECFREAKS Cutebot Pro, a ready-made micro:bit robot with encoder motors. A printed cage gives it pin holes, so System 488 parts attach to it.
+status: started
+start: builds/cutebot-pro-cute-cage
+facts:
+- {label: Controller, value: 'micro:bit, on the robot''s own board'}
+- {label: Motors, value: 'Two motors with wheel encoders, built in'}
+- {label: Software, value: 'MakeCode, in blocks or Python, with the Cutebot Pro extension'}
+- {label: Connects with, value: M3 screws to the robot; friction pins to everything else}

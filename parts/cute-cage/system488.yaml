@@ -1,0 +1,44 @@
+system488: 1
+kind: part
+title: Cute Cage
+summary: A lighter cage for the ELECFREAKS Cutebot Pro. A frame at the front, flat pin-hole decks over the wheels, and the battery and micro:bit left open. 13 prints.
+status: draft
+kits: [cutebot-pro]
+group: robots
+facts:
+- {label: Fits, value: ELECFREAKS Cutebot Pro}
+- {label: Prints, value: '13: 8 designs, 5 of them printed twice'}
+- {label: Mounts with, value: 8 M3 screws into the robot's own bosses and screw holes}
+- {label: Joins with, value: Friction pins on one 8 mm grid}
+hardware:
+- {item: 4 M3 × 6 screws for the lower deck}
+- {item: '4 M3 screws for the upper deck, about 4 mm longer than the robot''s own screws there'}
+- {item: '32 friction pins, 2 units long, and 2 more for the caster'}
+- {item: 'An EV3 ball caster, in place of the robot''s own casters'}
+source: src/cute_cage.scad
+view: [-1.0, 1.35, 0.95]
+pieces:
+- {id: nose, label: Nose, note: 'On the lower deck, screwed to the two front bosses; the caster pins onto its front', stl: assembly/nose.stl, colour: '#8e6bd6', model: {scad: src/cute_cage.scad, set: {part: nose}}}
+- {id: crossbar, label: Cross bar, note: 'Across the lower deck, screwed to the two side bosses; carries the corner posts', stl: assembly/crossbar.stl, colour: '#8e6bd6', model: {scad: src/cute_cage.scad, set: {part: crossbar}}}
+- {id: side_l, label: 'Side frame, left', note: Ahead of the wheel; its front column is the corner post, stl: assembly/side_l.stl, colour: '#8e6bd6', model: {scad: src/cute_cage.scad, set: {part: side_l}}}
+- {id: side_r, label: 'Side frame, right', stl: assembly/side_r.stl, colour: '#8e6bd6', model: {scad: src/cute_cage.scad, set: {part: side_r}}}
+- {id: fbar, label: Front bar, note: 'In front of the micro:bit', stl: assembly/fbar.stl, colour: '#f29a00', model: {scad: src/cute_cage.scad, set: {part: fbar}}}
+- {id: riser_l, label: 'Riser, left', note: 'On the upper deck, screwed down; holds up the beam', stl: assembly/riser_l.stl, colour: '#e07b39', model: {scad: src/cute_cage.scad, set: {part: riser_l}}}
+- {id: riser_r, label: 'Riser, right', stl: assembly/riser_r.stl, colour: '#e07b39', model: {scad: src/cute_cage.scad, set: {part: riser_r}}}
+- {id: rail_l, label: 'Side rail, left', stl: assembly/rail_l.stl, colour: '#7a5cc4', model: {scad: src/cute_cage.scad, set: {part: rail_l}}}
+- {id: rail_r, label: 'Side rail, right', stl: assembly/rail_r.stl, colour: '#7a5cc4', model: {scad: src/cute_cage.scad, set: {part: rail_r}}}
+- {id: plate_l, label: 'Plate, left', note: Over the wheel, stl: assembly/plate_l.stl, colour: '#f29a00', model: {scad: src/cute_cage.scad, set: {part: plate_l}}}
+- {id: plate_r, label: 'Plate, right', stl: assembly/plate_r.stl, colour: '#f29a00', model: {scad: src/cute_cage.scad, set: {part: plate_r}}}
+- {id: beam_l, label: 'Beam, left', note: Beside the battery, stl: assembly/beam_l.stl, colour: '#e8a33a', model: {scad: src/cute_cage.scad, set: {part: beam_l}}}
+- {id: beam_r, label: 'Beam, right', stl: assembly/beam_r.stl, colour: '#e8a33a', model: {scad: src/cute_cage.scad, set: {part: beam_r}}}
+- {id: pins, label: Friction pins, note: '32, 2 units long', hardware: true, stl: assembly/pins.stl, colour: '#222222', model: {scad: src/cute_cage.scad, set: {part: pins}}}
+- {id: screws, label: M3 screws, note: '8', hardware: true, stl: assembly/screws.stl, colour: '#99aaaa', model: {scad: src/cute_cage.scad, set: {part: screws}}}
+prints:
+- {title: Nose, set: Lower deck, stl: [stl/nose.stl], note: Print 1, model: {scad: src/cute_cage.scad, set: {part: print_nose}}}
+- {title: Cross bar, set: Lower deck, stl: [stl/crossbar.stl], note: Print 1, model: {scad: src/cute_cage.scad, set: {part: print_crossbar}}}
+- {title: Side frame, set: Front, stl: [stl/side.stl], note: 'Print 2, one for each side', model: {scad: src/cute_cage.scad, set: {part: print_side_l}}}
+- {title: Front bar, set: Front, stl: [stl/fbar.stl], note: Print 1, model: {scad: src/cute_cage.scad, set: {part: print_fbar}}}
+- {title: Riser, set: Top, stl: [stl/riser.stl], note: Print 2, model: {scad: src/cute_cage.scad, set: {part: print_riser_l}}}
+- {title: Side rail, set: Top, stl: [stl/rail.stl], note: Print 2, model: {scad: src/cute_cage.scad, set: {part: print_rail_l}}}
+- {title: Plate, set: Top, stl: [stl/plate.stl], note: Print 2, model: {scad: src/cute_cage.scad, set: {part: print_plate_l}}}
+- {title: Beam, set: Top, stl: [stl/beam.stl], note: Print 2, model: {scad: src/cute_cage.scad, set: {part: print_beam_l}}}
